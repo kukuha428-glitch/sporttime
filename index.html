@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SportTime — спортивний клуб</title>
+
+    <meta
+        name="description"
+        content="SportTime — спортивний клуб. Тренування, дисципліна, прогрес та результат."
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="shortcut icon"
+        href="images/Логотип для вкладки.svg"
+        type="image/svg+xml"
+    >
+
+<style id="scroll-active-nav">
+    /* Активная вкладка при прокрутке */
+    .nav__list a.is-active {
+        color: #9acd00 !important;
+    }
+
+    .nav__list a.is-active::after {
+        width: 100% !important;
+    }
+</style>
+
+
+<style id="scroll-active-nav-fix">
+/* Убираем старое подчёркивание, которое зависело от #hash.
+   Активной остаётся только вкладка с классом .is-active. */
+body:has(#home:target) .nav__list a[href="#home"]::after,
+body:has(#about:target) .nav__list a[href="#about"]::after,
+body:has(#training:target) .nav__list a[href="#training"]::after,
+body:has(#membership:target) .nav__list a[href="#membership"]::after,
+body:has(#contacts:target) .nav__list a[href="#contacts"]::after {
+    width: 0 !important;
+}
+
+body:has(#home:target) .nav__list a.is-active::after,
+body:has(#about:target) .nav__list a.is-active::after,
+body:has(#training:target) .nav__list a.is-active::after,
+body:has(#membership:target) .nav__list a.is-active::after,
+body:has(#contacts:target) .nav__list a.is-active::after {
+    width: 100% !important;
+}
+
+body:has(#home:target) .nav__list a[href="#home"],
+body:has(#about:target) .nav__list a[href="#about"],
+body:has(#training:target) .nav__list a[href="#training"],
+body:has(#membership:target) .nav__list a[href="#membership"],
+body:has(#contacts:target) .nav__list a[href="#contacts"] {
+    color: #fff !important;
+}
+
+body:has(#home:target) .nav__list a.is-active,
+body:has(#about:target) .nav__list a.is-active,
+body:has(#training:target) .nav__list a.is-active,
+body:has(#membership:target) .nav__list a.is-active,
+body:has(#contacts:target) .nav__list a.is-active {
+    color: #9acd00 !important;
+}
+</style>
+
+</head>
+
+
+<body>
+
+<header class="header">
+
+    <div class="header__container">
+
+        <nav class="nav">
+
+            <a href="#home" class="nav__logo">
+                <img
+                    src="images/Логотип для шапки.svg"
+                    alt="SportTime"
+                >
+            </a>
+
+
+            <ul class="nav__list">
+
+                <li>
+                    <a href="#home">Головна</a>
+                </li>
+
+                <li>
+                    <a href="#about">Про клуб</a>
+                </li>
+
+                <li>
+                    <a href="#training">Тренування</a>
+                </li>
+
+                <li>
+                    <a href="#membership">Абонементи</a>
+                </li>
+
+                <li>
+                    <a href="#contacts">Контакти</a>
+                </li>
+
+            </ul>
+
+
+            <a href="#membership" class="nav__button">
+                Приєднатись
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<!-- =========================================
+     ГОЛОВНИЙ ЕКРАН
+========================================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero__container">
+
+
+        <!-- ЛІВА ЧАСТИНА -->
+
+        <div class="hero__content">
+
+
+            <div class="hero__subtitle">
+                ТРЕНУВАННЯ · ДИСЦИПЛІНА · ПРОГРЕС
+            </div>
+
+
+            <h1 class="hero__title">
+
+                <span class="hero__title-white">
+                    ЗМІНИ СЕБЕ
+                </span>
+
+                <span class="hero__title-green">
+                    ЗМІНИ СВОЄ ЖИТТЯ
+                </span>
+
+            </h1>
+
+
+            <div class="hero__accent-line"></div>
+
+
+            <p class="hero__text">
+
+                Кожне тренування — це крок до кращої версії себе.
+                Ми створюємо середовище, де народжуються звички,
+                форма та характер.
+
+            </p>
+
+
+            <!-- ТРИ БЛОКИ -->
+
+            <div class="hero__features">
+
+
+                <div class="hero__feature">
+
+                    <div class="hero__feature-icon">
+                        +
+                    </div>
+
+                    <h3>
+                        ЧІТКА МЕТА
+                    </h3>
+
+                    <p>
+                        Системний підхід
+                        та персональний план
+                        для твого результату.
+                    </p>
+
+                </div>
+
+
+                <div class="hero__feature">
+
+                    <div class="hero__feature-icon">
+                        ⚡
+                    </div>
+
+                    <h3>
+                        СИЛА ДИСЦИПЛІНИ
+                    </h3>
+
+                    <p>
+                        Ефективні тренування
+                        та сучасне обладнання
+                        для твого максимуму.
+                    </p>
+
+                </div>
+
+
+                <div class="hero__feature">
+
+                    <div class="hero__feature-icon">
+                        ↗
+                    </div>
+
+                    <h3>
+                        ПРОГРЕС ЩОДНЯ
+                    </h3>
+
+                    <p>
+                        Маленькі кроки сьогодні —
+                        великі зміни завтра.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- КНОПКИ -->
+
+            <div class="hero__buttons">
+
+                <a
+                    href="#membership"
+                    class="button button--primary"
+                >
+                    ОБРАТИ АБОНЕМЕНТ
+                    <span></span>
+                </a>
+
+
+                <a
+                    href="#about"
+                    class="button button--secondary"
+                >
+                    ДІЗНАТИСЬ БІЛЬШЕ
+                    <span></span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             ПРАВИЙ ЄДИНИЙ ВІЗУАЛ
+        ================================== -->
+
+        <div class="hero__visual">
+
+            <img
+                src="images/Главная вкладка человек.svg"
+                alt="SportTime спортсмен"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     ПРО КЛУБ
+========================================= -->
+
+<section class="about" id="about">
+
+    <!-- HERO -->
+
+    <div class="about__hero">
+
+        <div class="about__hero-content">
+
+            <div class="about__decor">
+                
+            </div>
+
+            <h1 class="about__title">
+                <span><strong>SportTime</strong> —</span>
+                <span class="about__title-green">ПРОСТІР</span>
+                <span>СИЛИ ТА ПОВНОГО</span>
+                <span>ВІДНОВЛЕННЯ</span>
+                <span class="about__title-swoosh" aria-hidden="true"></span>
+            </h1>
+
+            <p class="about__text">
+                Спортивний клуб <span>«SportTime»</span> — це більше, ніж просто тренажерна зала.
+                Це сучасні умови для адаптивного спорту, фізичної реабілітації та силового тренінгу,
+                створені з глибокою повагою до наших захисників і захисниць.
+            </p>
+
+            <div class="about__mission">
+
+        <div class="about__mission-emblem">
+
+            <img
+                src="images/Про клуб герб.svg"
+                alt="Герб України"
+            >
+
+        </div>
+
+
+        <p>
+             Ми створили <span class="mission-highlight">безбар'єрне середовище</span>,
+             де кожен ветеран може пройти шлях від відновлення після травм і поранень
+            до високих спортивних результатів або просто підтримання відмінної фізичної форми.
+            
+        </p>
+
+        </div>
+
+        </div>
+
+        <div class="about__image">
+            <img
+                src="images/Про клуб правый угол.svg"
+                alt="SportTime"
+            >
+        </div>
+
+    </div>
+
+
+    <!-- ADVANTAGES -->
+
+    <div class="about__advantages">
+
+        <h2>
+            Чому обирають <span>SportTime</span>
+        </h2>
+
+
+        <div class="about__cards">
+
+
+            <!-- CARD 1 -->
+
+            <article class="about__card">
+
+                <div class="about__card-icon">
+                    ♿
+                </div>
+
+                <h3>
+                    БЕЗБАР'ЄРНІСТЬ
+                </h3>
+
+                <p>
+                    Плавні заїзди, широкі проходи,
+                    спеціалізовані роздягальні
+                    та адаптовані тренажери.
+                </p>
+
+            </article>
+
+
+            <!-- CARD 2 -->
+
+            <article class="about__card">
+
+                <div class="about__card-icon">
+                    ⚒
+                </div>
+
+                <h3>
+                    ІНДИВІДУАЛЬНИЙ
+                    ПІДХІД
+                </h3>
+
+                <p>
+                    Індивідуальні програми тренувань
+                    та відновлення з урахуванням
+                    стану, цілей і можливостей.
+                </p>
+
+            </article>
+
+
+            <!-- CARD 3 -->
+
+            <article class="about__card">
+
+                <div class="about__card-icon">
+                    ♡
+                </div>
+
+                <h3>
+                    ПСИХОЛОГІЧНИЙ
+                    КОМФОРТ
+                </h3>
+
+                <p>
+                    Атмосфера взаємної поваги,
+                    побратимства та підтримки
+                    без зайвого шуму й метушні.
+                </p>
+
+            </article>
+
+
+            <!-- CARD 4 -->
+
+            <article class="about__card">
+
+                <div class="about__card-icon">
+                    ♧
+                </div>
+
+                <h3>
+                    ПЛІЧ-О-ПЛІЧ
+                </h3>
+
+                <p>
+                    Місце, де ветерани та цивільні
+                    тренуються разом, формуючи сильне
+                    та згуртоване співтовариство.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <!-- CTA -->
+
+    <div class="about__cta">
+
+        <div class="about__cta-decoration">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="about__cta-text">
+
+            <div>
+                ТУТ ПОЧИНАЄТЬСЯ ТВОЄ НОВЕ ЖИТТЯ.
+            </div>
+
+            <strong>
+                СИЛА. ВІДНОВЛЕННЯ. ПЕРЕМОГА.
+            </strong>
+
+        </div>
+
+
+        <a
+            href="#membership"
+            class="about__cta-button"
+        >
+            ОБРАТИ АБОНЕМЕНТ
+            <span></span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     ТРЕНУВАННЯ
+========================================= -->
+
+<section class="training" id="training">
+
+    <div class="training__container">
+
+        <div class="training__header">
+
+            <div class="training__label">
+                ТРЕНУВАННЯ · РУХ · ВІДНОВЛЕННЯ
+            </div>
+
+            <h2 class="training__title">
+                ОБИРАЙ СВІЙ
+                <span>НАПРЯМОК.</span>
+            </h2>
+
+            <p class="training__intro">
+                Ми підбираємо програму під будь-які фізичні
+                можливості та цілі.
+            </p>
+
+        </div>
+
+
+        <div class="training__grid">
+
+
+            <!-- 01 -->
+
+            <article class="training__card">
+
+                <div class="training__card-top">
+
+                    <span class="training__number">
+                        01
+                    </span>
+
+                    <span class="training__icon">
+                        🏆
+                    </span>
+
+                </div>
+
+                <h3>
+                    АДАПТИВНИЙ ФІТНЕС
+                    <br>
+                    ТА РЕАБІЛІТАЦІЯ
+                </h3>
+
+                <p>
+                    Індивідуально розроблені програми після травм,
+                    ампутацій або тривалих перерв. Робота над
+                    мобільністю суглобів, зміцненням м'язового
+                    корсета та відновленням механіки рухів.
+                </p>
+
+                <div class="training__card-line"></div>
+
+            </article>
+
+
+            <!-- 02 -->
+
+            <article class="training__card">
+
+                <div class="training__card-top">
+
+                    <span class="training__number">
+                        02
+                    </span>
+
+                    <span class="training__icon">
+                        💪
+                    </span>
+
+                </div>
+
+                <h3>
+                    СИЛОВИЙ ТРЕНІНГ
+                    <br>
+                    ТА ПАУЕРЛІФТИНГ
+                </h3>
+
+                <p>
+                    Зона вільних ваг, обладнана якісними грифами,
+                    помостами та стійками. Підходить як для
+                    підтримки тонусу, так і для підготовки
+                    до змагань, включно з ветеранськими турнірами
+                    та Іграми Непокорених.
+                </p>
+
+                <div class="training__card-line"></div>
+
+            </article>
+
+
+            <!-- 03 -->
+
+            <article class="training__card">
+
+                <div class="training__card-top">
+
+                    <span class="training__number">
+                        03
+                    </span>
+
+                    <span class="training__icon">
+                        🧘
+                    </span>
+
+                </div>
+
+                <h3>
+                    ФУНКЦІОНАЛЬНИЙ ТРЕНІНГ
+                    <br>
+                    ТА СТРЕТЧИНГ
+                </h3>
+
+                <p>
+                    Вправи з власною вагою, петлями TRX,
+                    еспандерами та легкими обтяженнями.
+                    Направлені на розвиток витривалості,
+                    балансу, зняття м'язових затисків
+                    та нормалізацію сну.
+                </p>
+
+                <div class="training__card-line"></div>
+
+            </article>
+
+
+            <!-- 04 -->
+
+            <article class="training__card">
+
+                <div class="training__card-top">
+
+                    <span class="training__number">
+                        04
+                    </span>
+
+                    <span class="training__icon">
+                        🎯
+                    </span>
+
+                </div>
+
+                <h3>
+                    ПЕРСОНАЛЬНИЙ
+                    <br>
+                    ТРЕНІНГ
+                </h3>
+
+                <p>
+                    Робота один на один із тренером, який контролює
+                    техніку, дозує навантаження та адаптує кожну
+                    вправу під ваше поточне самопочуття.
+                </p>
+
+                <div class="training__card-line"></div>
+
+            </article>
+
+        </div>
+
+
+        <div class="training__bottom">
+
+            <div class="training__bottom-decoration">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="training__bottom-text">
+
+                <span>
+                    ТВОЯ МЕТА
+                </span>
+
+                <strong>
+                    НАШ ПІДХІД.
+                </strong>
+
+            </div>
+
+            <a
+                href="#contacts"
+                class="training__button"
+            >
+                ЗАПИСАТИСЯ НА ТРЕНУВАННЯ
+                <span></span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     АБОНЕМЕНТИ
+========================================= -->
+
+<section class="membership" id="membership">
+
+    <div class="membership__container">
+
+        <!-- HEADER -->
+
+        <div class="membership__header">
+
+            <div class="membership__label">
+                АБОНЕМЕНТИ · ДОСТУП · ПІДТРИМКА
+            </div>
+
+            <h2 class="membership__title">
+                ОБИРАЙ
+                <span>СВІЙ ФОРМАТ.</span>
+            </h2>
+
+            <p class="membership__intro">
+                Ми створили різні формати абонементів,
+                щоб кожен міг обрати оптимальні умови
+                для тренувань та відновлення.
+            </p>
+
+        </div>
+
+
+        <!-- ВЕТЕРАН -->
+
+        <div class="membership__veteran">
+
+            <div class="membership__veteran-icon">
+                ★
+            </div>
+
+            <div class="membership__veteran-content">
+
+                <div class="membership__veteran-label">
+                    СОЦІАЛЬНА ПРОГРАМА SPORTTIME
+                </div>
+
+                <h3>
+                    АБОНЕМЕНТ
+                    <span>«ВЕТЕРАН»</span>
+                </h3>
+
+                <p>
+                    Для УБД та ветеранів війни діють
+                    спеціальні соціальні умови.
+                </p>
+
+                <div class="membership__veteran-note">
+                    За наявності посвідчення УБД /
+                    інвалідності внаслідок війни
+                </div>
+
+            </div>
+
+            <div class="membership__veteran-price">
+
+                <span>
+                    1500₴ 
+                </span>
+
+                <small>
+                    / ЗНИЖКА 50%
+                </small>
+
+                <em>
+                    на вибір під формат залу
+                </em>
+
+            </div><a
+    href="#"
+    class="membership__veteran-button"
+    id="veteranSignupButton"
+>
+    ДІЗНАТИСЯ ПРО АБОНЕМЕНТ
+    <span></span>
+</a>
+
+        </div>
+
+
+        <!-- ОСНОВНІ АБОНЕМЕНТИ -->
+
+        <div class="membership__plans">
+
+
+            <!-- БАЗОВИЙ -->
+
+            <article class="membership__plan">
+
+                <div class="membership__plan-top">
+
+                    <span class="membership__number">
+                        01
+                    </span>
+
+                    <span class="membership__plan-icon">
+                        ◈
+                    </span>
+
+                </div>
+
+                <h3>
+                    «БАЗОВИЙ»
+                </h3>
+
+                <div class="membership__plan-subtitle">
+                    12 ЗАНЯТЬ
+                </div>
+
+                <div class="membership__price">
+                    1000
+                    <span>₴</span>
+                </div>
+
+                <div class="membership__period">
+                    / МІС
+                </div>
+
+                <div class="membership__line"></div>
+
+                <ul>
+                    <li>
+                        <span>+</span>
+                        12 відвідувань залу протягом місяця
+                    </li>
+
+                    <li>
+                        <span>+</span>
+                        Доступ до роздягалень та душових
+                    </li>
+                </ul>
+
+                <a
+                    href="#contacts"
+                    class="membership__button membership__button--outline"
+                >
+                    ОБРАТИ
+                    <span></span>
+                </a>
+
+            </article>
+
+
+            <!-- БЕЗЛІМІТ -->
+
+            <article class="membership__plan membership__plan--featured">
+
+                <div class="membership__popular">
+                    ПОПУЛЯРНИЙ
+                </div>
+
+                <div class="membership__plan-top">
+
+                    <span class="membership__number">
+                        02
+                    </span>
+
+                    <span class="membership__plan-icon">
+                        ∞
+                    </span>
+
+                </div>
+
+                <h3>
+                    «БЕЗЛІМІТ»
+                </h3>
+
+                <div class="membership__plan-subtitle">
+                    ВІЛЬНИЙ ДОСТУП
+                </div>
+
+                <div class="membership__price">
+                    1750
+                    <span>₴</span>
+                </div>
+
+                <div class="membership__period">
+                    / МІС
+                </div>
+
+                <div class="membership__line"></div>
+
+                <ul>
+                    <li>
+                        <span>+</span>
+                        Необмежена кількість відвідувань
+                    </li>
+
+                    <li>
+                        <span>+</span>
+                        Вступна консультація тренера
+                    </li>
+                </ul>
+
+                <a
+                    href="#contacts"
+                    class="membership__button membership__button--primary"
+                >
+                    ОБРАТИ
+                    <span></span>
+                </a>
+
+            </article>
+
+
+            <!-- ПЕРСОНАЛЬНИЙ -->
+
+            <article class="membership__plan">
+
+                <div class="membership__plan-top">
+
+                    <span class="membership__number">
+                        03
+                    </span>
+
+                    <span class="membership__plan-icon">
+                        <span class="target-icon"></span>
+                    </span>
+
+                </div>
+
+                <h3>
+                    «ПЕРСОНАЛЬНИЙ»
+                </h3>
+
+                <div class="membership__plan-subtitle">
+                    ІНДИВІДУАЛЬНА РОБОТА
+                </div>
+
+                <div class="membership__price">
+                    3000
+                    <span>₴</span>
+                </div>
+
+                <div class="membership__period">
+                    / МІС
+                </div>
+
+                <div class="membership__line"></div>
+
+                <ul>
+                    <li>
+                        <span>+</span>
+                        Безлімітний доступ до залу
+                    </li>
+
+                    <li>
+                        <span>+</span>
+                        10 персональних тренувань
+                        з реабілітологом/інструктором
+                    </li>
+                </ul>
+
+                <a
+                    href="#contacts"
+                    class="membership__button membership__button--outline"
+                >
+                    ОБРАТИ
+                    <span></span>
+                </a>
+
+            </article>
+
+        </div>
+
+
+        <!-- НИЖНЯЯ ИНФОРМАЦИЯ -->
+
+        <div class="membership__footer">
+
+            <div class="membership__footer-mark">
+                SPORTTIME
+            </div>
+
+            <p>
+                Підберемо формат тренувань відповідно
+                до ваших можливостей, цілей та потреб.
+            </p>
+
+            <a href="#contacts">
+                ЗАПИТАТИ ПРО АБОНЕМЕНТ
+                <span></span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     КОНТАКТИ
+========================================= -->
+
+<section class="contacts" id="contacts">
+
+    <div class="contacts__container">
+
+        <div class="contacts__header">
+
+            <div class="contacts__label">
+                КОНТАКТИ · SPORTTIME
+            </div>
+
+            <h2 class="contacts__title">
+                БУДЕМО
+                <span>НА ЗВ'ЯЗКУ.</span>
+            </h2>
+
+            <p class="contacts__intro">
+                Маєте запитання щодо тренувань, абонементів
+                або умов відвідування? Зв'яжіться з нами.
+            </p>
+
+        </div>
+
+
+        <div class="contacts__grid">
+
+
+            <!-- ФОП -->
+
+            <div class="contacts__card contacts__card--wide">
+
+                <div class="contacts__number">
+                    01
+                </div>
+
+                <div class="contacts__icon">
+                    ◈
+                </div>
+
+                <div class="contacts__content">
+
+                    <div class="contacts__label-small">
+                        ВЛАСНИК / ФОП
+                    </div>
+
+                    <h3>
+                        СУРАЛЄЄВА
+                        <span>НАТАЛЯ ЕДУАРДІВНА</span>
+                    </h3>
+
+                    <p>
+                        Фізична особа-підприємець
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ТЕРНІВКА -->
+
+            <div class="contacts__card">
+
+                <div class="contacts__number">
+                    02
+                </div>
+
+                <div class="contacts__icon">
+                    ⌖
+                </div>
+
+                <div class="contacts__content">
+
+                    <div class="contacts__label-small">
+                        ТЕРНІВКА
+                    </div>
+
+                    <h3>
+                        ВУЛ. ГРИГОРІЯ
+                        <span>СКОВОРОДИ, 8</span>
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <!-- ПАВЛОГРАД -->
+
+            <div class="contacts__card">
+
+                <div class="contacts__number">
+                    03
+                </div>
+
+                <div class="contacts__icon">
+                    ⌖
+                </div>
+
+                <div class="contacts__content">
+
+                    <div class="contacts__label-small">
+                        ЗАЛ · ПАВЛОГРАД
+                    </div>
+
+                    <h3>
+                        ВУЛ. СОБОРНА
+                        <span>97А</span>
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <!-- КОНТАКТИ -->
+
+            <div class="contacts__card contacts__card--contact">
+
+                <div class="contacts__number">
+                    04
+                </div>
+
+                <div class="contacts__icon">
+                    ☎
+                </div>
+
+                <div class="contacts__content">
+
+                    <div class="contacts__label-small">
+                        КОНТАКТИ
+                    </div>
+
+                    <a
+                        href="tel:0994171998"
+                        class="contacts__phone"
+                    >
+                        099 417 19 98
+                    </a>
+
+                    <p>
+                        Дмитро
+                    </p>
+
+                    <a
+                        href="mailto:sport45time@gmail.com"
+                        class="contacts__email"
+                    >
+                        sport45time@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="contacts__bottom">
+
+            <div class="contacts__bottom-text">
+
+                <span>
+                    SPORTTIME
+                </span>
+
+                <strong>
+                    ЗАВЖДИ НА ЗВ'ЯЗКУ.
+                </strong>
+
+            </div>
+
+            <a
+                href="tel:0994171998"
+                class="contacts__button"
+            >
+                ЗАТЕЛЕФОНУВАТИ
+                <span></span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<footer class="footer">
+
+    <div class="container">
+
+        SportTime © 2026
+
+    </div>
+
+</footer>
+
+<!-- =========================================================
+     МОДАЛЬНЕ ВІКНО — ЗАПИС
+========================================================= -->
+<div class="signup-modal" id="signupModal">
+
+    <div class="signup-modal__overlay"></div>
+
+    <div class="signup-modal__window">
+
+        <button
+            type="button"
+            class="signup-modal__close"
+            id="signupClose"
+            aria-label="Закрити"
+        >×</button>
+
+        <div class="signup-modal__label">
+            SPORTTIME · ЗАПИС
+        </div>
+
+        <h2 class="signup-modal__title">
+            ХОЧЕШЬ
+            <span>ПОЧАТИ?</span>
+        </h2>
+
+        <p class="signup-modal__text">
+            Залиште свої дані — адміністратор клубу
+            зв'яжеться з вами та допоможе оформити абонемент.
+        </p>
+
+        <div class="signup-modal__plan">
+            <span>ОБРАНИЙ АБОНЕМЕНТ</span>
+            <strong id="selectedPlan">«БЕЗЛІМІТ»</strong>
+        </div>
+
+        <form class="signup-form" id="signupForm">
+
+            <div class="signup-form__field">
+                <label for="signupName">ІМ'Я</label>
+                <input
+                    type="text"
+                    id="signupName"
+                    name="name"
+                    placeholder="Ваше ім'я"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="signup-form__field">
+                <label for="signupPhone">НОМЕР ТЕЛЕФОНУ</label>
+                <input
+                    type="tel"
+                    id="signupPhone"
+                    name="phone"
+                    placeholder="+380 XX XXX XX XX"
+                    autocomplete="tel"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="signup-form__submit">
+                НАДІСЛАТИ ЗАПИТ
+                <span></span>
+            </button>
+
+        </form>
+
+        <div class="signup-form__success" id="signupSuccess">
+            <strong>ДЯКУЄМО!</strong>
+            <span>
+                Ваш запит прийнято.
+                Адміністратор зв'яжеться з вами.
+            </span>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- =========================================================
+     МОДАЛЬНЕ ВІКНО — ТЕЛЕФОН
+========================================================= -->
+<div class="phone-modal" id="phoneModal">
+
+    <div class="phone-modal__overlay"></div>
+
+    <div class="phone-modal__window">
+
+        <button
+            type="button"
+            class="phone-modal__close"
+            id="phoneModalClose"
+            aria-label="Закрити"
+        >×</button>
+
+        <div class="phone-modal__label">
+            SPORTTIME · КОНТАКТИ
+        </div>
+
+        <h2 class="phone-modal__title">
+            ЗАТЕЛЕФОНУЙТЕ
+            <span>НАМ.</span>
+        </h2>
+
+        <div class="phone-modal__phone">
+            <a href="tel:0994171998">099 417 19 98</a>
+            <span>Дмитро</span>
+        </div>
+
+        <p class="phone-modal__text">
+            Будемо раді відповісти на ваші запитання
+            та допомогти з вибором тренувань.
+        </p>
+
+        <a href="tel:0994171998" class="phone-modal__call">
+            ЗАТЕЛЕФОНУВАТИ
+            <span></span>
+        </a>
+
+    </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* =========================================================
+       ACTIVE NAVIGATION
+    ========================================================= */
+    const sections = [
+        document.getElementById("home"),
+        document.getElementById("about"),
+        document.getElementById("training"),
+        document.getElementById("membership"),
+        document.getElementById("contacts")
+    ].filter(Boolean);
+
+    const navLinks = Array.from(
+        document.querySelectorAll('.nav__list a[href^="#"]')
+    );
+
+    function setActive(id) {
+        navLinks.forEach(function (link) {
+            link.classList.toggle(
+                "is-active",
+                link.getAttribute("href") === "#" + id
+            );
+        });
+    }
+
+    function updateActiveOnScroll() {
+        const marker = window.scrollY + window.innerHeight * 0.30;
+        let current = sections[0];
+
+        sections.forEach(function (section) {
+            if (section.offsetTop <= marker) {
+                current = section;
+            }
+        });
+
+        if (current) setActive(current.id);
+    }
+
+    navLinks.forEach(function (link) {
+        link.addEventListener("click", function () {
+            setActive(link.getAttribute("href").replace("#", ""));
+        });
+    });
+
+    let ticking = false;
+
+    window.addEventListener("scroll", function () {
+        if (!ticking) {
+            window.requestAnimationFrame(function () {
+                updateActiveOnScroll();
+                ticking = false;
+            });
+            ticking = true;
+        }
+    }, { passive: true });
+
+    updateActiveOnScroll();
+
+    window.addEventListener("hashchange", function () {
+        const id = window.location.hash.replace("#", "");
+        if (id) setActive(id);
+    });
+
+
+    /* =========================================================
+       SIGNUP MODAL — КНОПКИ "ОБРАТИ"
+    ========================================================= */
+    const signupModal = document.getElementById("signupModal");
+    const signupClose = document.getElementById("signupClose");
+    const signupForm = document.getElementById("signupForm");
+    const selectedPlan = document.getElementById("selectedPlan");
+    const signupSuccess = document.getElementById("signupSuccess");
+
+    function closeSignupModal() {
+        if (!signupModal) return;
+        signupModal.classList.remove("is-open");
+
+        if (!phoneModal || !phoneModal.classList.contains("is-open")) {
+            document.body.style.overflow = "";
+        }
+    }
+
+    if (signupModal && signupForm && selectedPlan && signupSuccess) {
+
+        document.querySelectorAll(".membership__button").forEach(function (button) {
+
+            button.addEventListener("click", function (event) {
+                event.preventDefault();
+
+                const card = button.closest(".membership__plan");
+
+                if (card) {
+                    const planName = card.querySelector("h3")?.textContent.trim();
+                    if (planName) selectedPlan.textContent = planName;
+                }
+
+                signupForm.style.display = "";
+                signupSuccess.classList.remove("is-visible");
+
+                signupModal.classList.add("is-open");
+                document.body.style.overflow = "hidden";
+
+                setTimeout(function () {
+                    const nameInput = document.getElementById("signupName");
+                    if (nameInput) nameInput.focus();
+                }, 300);
+            });
+
+        });
+
+        if (signupClose) {
+            signupClose.addEventListener("click", closeSignupModal);
+        }
+
+        const signupOverlay = signupModal.querySelector(".signup-modal__overlay");
+        if (signupOverlay) {
+            signupOverlay.addEventListener("click", closeSignupModal);
+        }
+
+        signupForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("signupName").value.trim();
+            const phone = document.getElementById("signupPhone").value.trim();
+            const plan = selectedPlan.textContent.trim();
+
+            if (!name || !phone) return;
+
+            console.log("НОВА ЗАЯВКА", {
+                name: name,
+                phone: phone,
+                plan: plan
+            });
+
+            signupForm.style.display = "none";
+            signupSuccess.classList.add("is-visible");
+        });/* =========================================================
+   ВЕТЕРАН — ЗАПИСЬ
+========================================================= */
+
+const veteranSignupButton =
+    document.getElementById("veteranSignupButton");
+
+if (veteranSignupButton && signupModal) {
+
+    veteranSignupButton.addEventListener("click", function(event){
+
+        event.preventDefault();
+
+        selectedPlan.textContent = "«ВЕТЕРАН»";
+
+        signupForm.style.display = "";
+        signupSuccess.classList.remove("is-visible");
+
+        signupModal.classList.add("is-open");
+
+        document.body.style.overflow = "hidden";
+
+        setTimeout(function(){
+            document.getElementById("signupName")?.focus();
+        }, 300);
+
+    });
+
+}
+    }
+
+
+    /* =========================================================
+       PHONE MODAL — КНОПКА "ЗАТЕЛЕФОНУВАТИ"
+    ========================================================= */
+    const phoneModal = document.getElementById("phoneModal");
+    const phoneModalClose = document.getElementById("phoneModalClose");
+
+    function closePhoneModal() {
+        if (!phoneModal) return;
+        phoneModal.classList.remove("is-open");
+
+        if (!signupModal || !signupModal.classList.contains("is-open")) {
+            document.body.style.overflow = "";
+        }
+    }
+
+    if (phoneModal) {
+
+        document.querySelectorAll(".contacts__button").forEach(function (button) {
+
+            button.addEventListener("click", function (event) {
+                event.preventDefault();
+
+                phoneModal.classList.add("is-open");
+                document.body.style.overflow = "hidden";
+            });
+
+        });
+
+        if (phoneModalClose) {
+            phoneModalClose.addEventListener("click", closePhoneModal);
+        }
+
+        const phoneOverlay = phoneModal.querySelector(".phone-modal__overlay");
+        if (phoneOverlay) {
+            phoneOverlay.addEventListener("click", closePhoneModal);
+        }
+    }
+
+
+    /* =========================================================
+       ESC — ЗАКРИТИ ВІДКРИТЕ ВІКНО
+    ========================================================= */
+    document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+
+        if (phoneModal && phoneModal.classList.contains("is-open")) {
+            closePhoneModal();
+            return;
+        }
+
+        if (signupModal && signupModal.classList.contains("is-open")) {
+            closeSignupModal();
+        }
+    });
+
+});
+</script>
+
+</body>
+</html>
